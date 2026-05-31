@@ -1,6 +1,3 @@
-# Spark_Declarative_Pipelines
-This Repo gives an understanding on the spark declarative pipelines with a specific use case 
-
 # Spark Declarative Pipelines
 
 Declarative approach to building and managing Apache Spark data pipelines with configuration-driven execution.
